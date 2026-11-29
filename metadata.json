@@ -1,0 +1,6 @@
+{
+  "name": "LAST BLOCK",
+  "description": "FIGHT. SURVIVE. TAKE BACK THE CITY. A stylized 3D isometric action beat 'em up and vehicle chase game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
